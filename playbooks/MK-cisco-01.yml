@@ -1,10 +1,10 @@
 ---
 - name: Test Ansible ios_command on Cisco IOS XE
   hosts: all
-  gather_facts: no
-  tasks:
-    - name: show version and ip interface brief
-      ios_command:
-        commands:
-          - show version
-          - show ip interface brief
+  cisco.ios.ios_command:
+    commands:
+      - show version
+  register: result
+
+- ansible.builtin.debug:
+    var: result.stdout
