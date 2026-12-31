@@ -4,7 +4,7 @@
   gather_facts: no
   tasks:
     - name: show version and ip interface brief
-        ios_command:
+      ios_command:
           commands:
               - show version
               - show ip interface brief
