@@ -13,3 +13,4 @@
   - name: Display command output as a message
     ansible.builtin.debug:
       msg: "{{ output.stdout[0] }}"
+      msg: "{{ output.stdout[0].split('\n') }}"
