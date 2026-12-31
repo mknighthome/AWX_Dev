@@ -6,6 +6,6 @@
   tasks:
     - name: VLAN Config
 	  cisco.ios.ios_vlans:
-	    config:
+        config:
           - name: USERS
             vlan_id: 10
