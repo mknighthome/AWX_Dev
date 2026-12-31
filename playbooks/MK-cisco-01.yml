@@ -5,7 +5,7 @@
   tasks:
     - name: show version and ip interface brief
       ios_command:
-          commands:
+        commands:
               - show version
               - show ip interface brief
         register: output 
