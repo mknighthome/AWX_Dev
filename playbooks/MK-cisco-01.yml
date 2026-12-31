@@ -11,5 +11,5 @@
         register: output 
 
     - name: print result
-        debug:
+      debug:
           var: output.stdout
