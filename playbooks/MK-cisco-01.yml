@@ -3,7 +3,7 @@
   hosts: all
   gather_facts: no
   tasks:
-     - name: show version and ip interface brief
+    - name: show version and ip interface brief
         ios_command:
           commands:
               - show version
