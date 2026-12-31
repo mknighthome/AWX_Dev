@@ -1,3 +1,4 @@
+---
 - name: Run Cisco IOS command
   cisco.ios.ios_command:
     commands:
