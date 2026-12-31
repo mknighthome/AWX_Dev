@@ -1,9 +1,15 @@
 ---
-- name: Test Ansible ios_command on Cisco IOS XE
+- name: Run IOS commands and save results
   hosts: all
-    commands:
-      - show version
-  register: result
+  gather_facts: no
+  tasks:
+    - name: Get version and interface status
+      cisco.ios.ios_command:
+        commands:
+          - show version
+          - show ip interface brief
+      register: show_result
 
-- ansible.builtin.debug:
-    var: result.stdout
+    - name: Display interface status
+      ansible.builtin.debug:
+        msg: "{{ show_result.stdout[1] }}"
