@@ -1,7 +1,6 @@
 ---
 - name: Test Ansible ios_command on Cisco IOS XE
   hosts: all
-  cisco.ios.ios_command:
     commands:
       - show version
   register: result
