@@ -6,6 +6,7 @@
     - name: Get version and interface status
       cisco.ios.ios_command:
         commands:
+          - show version
           - show ip interface brief
       register: show_result
 
