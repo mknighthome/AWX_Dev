@@ -6,8 +6,8 @@
     - name: show version and ip interface brief
       ios_command:
         commands:
-              - show version
-              - show ip interface brief
+          - show version
+          - show ip interface brief
         register: output 
 
      - name: print result
