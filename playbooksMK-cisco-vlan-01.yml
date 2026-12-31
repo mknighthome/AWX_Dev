@@ -1,0 +1,11 @@
+---
+- name: "VLAN Playbook"
+  hosts: switches
+  gather_facts: no
+
+  tasks:
+	- name: VLAN Config
+  	cisco.ios.ios_vlans:
+    	config:
+      	- name: USERS
+        	vlan_id: 10
