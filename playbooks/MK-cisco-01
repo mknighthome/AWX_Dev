@@ -1,5 +1,5 @@
  name: Test Ansible ios_command on Cisco IOS XE
-  hosts: iosxe
+  hosts: all
   tasks:
      - name: show version and ip interface brief
         ios_command:
