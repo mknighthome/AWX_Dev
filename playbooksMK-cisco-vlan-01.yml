@@ -1,11 +1,15 @@
 ---
-- name: "VLAN Playbook"
-  hosts: all
-  gather_facts: no
-
+- name: Configure VLANs
+  hosts: switches
+  gather_facts: false
   tasks:
-    - name: VLAN Config
-    cisco.ios.ios_vlans:
-      config:
-      - name: USERS
-        vlan_id: 10
+    - name: Create VLANs
+      cisco.ios.ios_vlans:
+        config:
+          - name: Finance
+            vlan_id: 10
+          - name: Sales
+            vlan_id: 20
+          - name: IT
+            vlan_id: 30
+        state: merged
