@@ -10,6 +10,6 @@
           - show ip interface brief
         register: output 
 
-     - name: print result
+    - name: print result
         debug:
           var: output.stdout
