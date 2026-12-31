@@ -1,6 +1,6 @@
 ---
 - name: "VLAN Playbook"
-  hosts: switches
+  hosts: all
   gather_facts: no
 
   tasks:
